@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Left bud circle -->
+    <path
+        android:pathData="M34,54m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0"
+        android:strokeColor="#D4A023"
+        android:strokeWidth="2"
+        android:fillColor="#00000000" />
+
+    <!-- Right bud circle -->
+    <path
+        android:pathData="M74,54m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0"
+        android:strokeColor="#22D3EE"
+        android:strokeWidth="2"
+        android:fillColor="#00000000" />
+
+    <!-- Signal line left to center -->
+    <path
+        android:pathData="M46,54L49,54"
+        android:strokeColor="#22D3EE"
+        android:strokeWidth="1.5"
+        android:fillColor="#00000000" />
+
+    <!-- Center relay node -->
+    <path
+        android:pathData="M54,54m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0"
+        android:strokeColor="#22D3EE"
+        android:strokeWidth="1.5"
+        android:fillColor="#0E7490" />
+
+    <!-- Signal line center to right -->
+    <path
+        android:pathData="M59,54L62,54"
+        android:strokeColor="#22D3EE"
+        android:strokeWidth="1.5"
+        android:fillColor="#00000000" />
+
+    <!-- Signal dots on left line -->
+    <path
+        android:pathData="M47.5,54m-1.5,0a1.5,1.5 0,1 1,3 0a1.5,1.5 0,1 1,-3 0"
+        android:fillColor="#22D3EE" />
+
+    <!-- Signal dots on right line -->
+    <path
+        android:pathData="M60.5,54m-1.5,0a1.5,1.5 0,1 1,3 0a1.5,1.5 0,1 1,-3 0"
+        android:fillColor="#22D3EE" />
+
+</vector>
