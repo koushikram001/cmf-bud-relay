@@ -1,8 +1,8 @@
-# CMF Bud Relay
+# CMF Eavesdrop
 
-**Turn your CMF Buds 2A into a covert eavesdropping device.**
+**Turn your earbuds into a spy mic with one tap.**
 
-CMF Bud Relay is an Android app that exploits the Bluetooth SCO (microphone) and A2DP (audio playback) profiles on CMF/Nothing earbuds to create a live audio relay. One earbud captures ambient sound via its microphone, the phone relays the audio stream, and the other earbud plays it back in real time.
+CMF Eavesdrop is an Android app that exploits the Bluetooth SCO (microphone) and A2DP (audio playback) profiles on CMF/Nothing earbuds to create a live eavesdropping device. One earbud captures ambient sound via its microphone, the phone bridges the audio stream, and the other earbud plays it back in real time.
 
 <p align="center">
   <img src=".github/screenshots/standby.png" width="250" alt="Standby HUD" />
@@ -12,7 +12,7 @@ CMF Bud Relay is an Android app that exploits the Bluetooth SCO (microphone) and
 
 ## Features
 
-- **Live Audio Relay** - SCO-to-A2DP bridge captures mic input from one bud and streams it to the other
+- **Live Eavesdrop** - SCO-to-A2DP bridge captures mic input from one bud and streams it to the other
 - **Role Assignment** - Assign transmitter (MIC) and receiver (SPK) roles to left/right buds, swap with one tap
 - **ANC Control** - Full noise control: Off, Transparency, Low/Mid/High NC, Adaptive
 - **Low Latency Mode** - Toggle low-latency audio for minimal delay

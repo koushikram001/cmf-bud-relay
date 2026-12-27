@@ -122,7 +122,7 @@ fun StatusHeader(state: UiState, viewModel: RelayViewModel) {
         verticalAlignment = Alignment.CenterVertically
     ) {
         Text(
-            "CMF BUD RELAY",
+            "CMF EAVESDROP",
             fontSize = 15.sp,
             fontWeight = FontWeight.Normal,
             fontFamily = ShareTech,
@@ -463,7 +463,7 @@ fun RelayNode(active: Boolean, scoConnected: Boolean) {
                 .background(NavyBlack)
         ) {
             Text(
-                if (active) "LIVE" else "OFF",
+                if (active) "TAP" else "OFF",
                 fontSize = 8.sp,
                 fontWeight = FontWeight.Bold,
                 color = borderColor,
@@ -782,7 +782,7 @@ fun StandbyHud(modifier: Modifier = Modifier) {
         ) {
             TelemetryItem(label = "BT", value = "READY", valueColor = TextSecondary)
             TelemetryItem(label = "SCO", value = "IDLE", valueColor = TextSecondary)
-            TelemetryItem(label = "RELAY", value = "OFF", valueColor = TextSecondary)
+            TelemetryItem(label = "LISTEN", value = "OFF", valueColor = TextSecondary)
         }
 
         Spacer(Modifier.weight(0.1f))
