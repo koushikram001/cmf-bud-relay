@@ -10,6 +10,8 @@ CMF Eavesdrop is an Android app that exploits the Bluetooth SCO (microphone) and
   <img src=".github/screenshots/active.png" width="250" alt="Eavesdrop Active" />
 </p>
 
+<a href="https://www.producthunt.com/products/cmf-bud-relay?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-cmf-bud-relay" target="_blank" rel="noopener noreferrer"><img alt="cmf-bud-relay - Eavesdrop through consumer earbuds. Open source. | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1386084&amp;theme=light&amp;t=1798454541116"></a>
+
 ## Features
 
 - **Live Eavesdrop** - SCO-to-A2DP bridge captures mic input from one bud and streams it to the other
